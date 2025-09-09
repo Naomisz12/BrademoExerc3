@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_app/pages/aula3_ex1.dart';
-import 'package:flutter_app/pages/aula3_ex2.dart';
+import 'screens/login_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -12,7 +11,8 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const MaterialApp(
-      home: Aula3Ex2(),
+      title: 'Página de Login - Aula 04',
+      home: LoginScreen(),
     );
   }
 }

@@ -1,0 +1,20 @@
+import 'package:flutter/material.dart';
+
+class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+          title: const Text(
+            'Flutter By Example',
+            style: TextStyle(color: Colors.white),
+          ),
+          backgroundColor: Colors.lightBlue),
+      body: const Center(
+        child: FlutterLogo(size: 150),
+      ),
+    );
+  }
+}
